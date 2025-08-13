@@ -26,7 +26,7 @@ The system consists of the following components:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/hashtag-trend-analysis.git
+   git clone https://github.com/pavantramesh/Real-Time-X-Hashtag-Trend-Analysis-Using-Apache-Kafka-and-Spark-Streaming.git
    cd hashtag-trend-analysis
    ```
 
