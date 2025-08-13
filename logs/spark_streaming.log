@@ -1,0 +1,1137 @@
+25/04/20 21:28:35 WARN Utils: Your hostname, Mohans-MacBook-Air-2.local resolves to a loopback address: 127.0.0.1; using 192.168.114.17 instead (on interface en0)
+25/04/20 21:28:35 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/mohan/.ivy2/cache
+The jars for the packages stored in: /Users/mohan/.ivy2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+mysql#mysql-connector-java added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-9fd24ace-9fe1-44f7-97fe-c1d8e84f45f3;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.3.2 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.3.2 in central
+	found org.apache.kafka#kafka-clients;2.8.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.8.4 in central
+	found org.slf4j#slf4j-api;1.7.32 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.2 in central
+	found org.spark-project.spark#unused;1.0.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.2 in central
+	found commons-logging#commons-logging;1.1.3 in local-m2-cache
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found mysql#mysql-connector-java;8.0.28 in central
+	found com.google.protobuf#protobuf-java;3.11.4 in central
+:: resolution report :: resolve 241ms :: artifacts dl 7ms
+	:: modules in use:
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	com.google.protobuf#protobuf-java;3.11.4 from central in [default]
+	commons-logging#commons-logging;1.1.3 from local-m2-cache in [default]
+	mysql#mysql-connector-java;8.0.28 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.2 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.2 from central in [default]
+	org.apache.kafka#kafka-clients;2.8.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.3.2 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.3.2 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;1.7.32 from central in [default]
+	org.spark-project.spark#unused;1.0.0 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.8.4 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-9fd24ace-9fe1-44f7-97fe-c1d8e84f45f3
+	confs: [default]
+	0 artifacts copied, 14 already retrieved (0kB/5ms)
+25/04/20 21:28:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/04/20 21:28:39 INFO SparkContext: Running Spark version 3.5.5
+25/04/20 21:28:39 INFO SparkContext: OS info Mac OS X, 15.4.1, aarch64
+25/04/20 21:28:39 INFO SparkContext: Java version 21.0.2
+25/04/20 21:28:39 INFO ResourceUtils: ==============================================================
+25/04/20 21:28:39 INFO ResourceUtils: No custom resources configured for spark.driver.
+25/04/20 21:28:39 INFO ResourceUtils: ==============================================================
+25/04/20 21:28:39 INFO SparkContext: Submitted application: RealTimeHashtagTrendAnalysis
+25/04/20 21:28:39 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+25/04/20 21:28:39 INFO ResourceProfile: Limiting resource is cpu
+25/04/20 21:28:39 INFO ResourceProfileManager: Added ResourceProfile id: 0
+25/04/20 21:28:39 INFO SecurityManager: Changing view acls to: mohan
+25/04/20 21:28:39 INFO SecurityManager: Changing modify acls to: mohan
+25/04/20 21:28:39 INFO SecurityManager: Changing view acls groups to: 
+25/04/20 21:28:39 INFO SecurityManager: Changing modify acls groups to: 
+25/04/20 21:28:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: mohan; groups with view permissions: EMPTY; users with modify permissions: mohan; groups with modify permissions: EMPTY
+25/04/20 21:28:39 INFO Utils: Successfully started service 'sparkDriver' on port 58426.
+25/04/20 21:28:39 INFO SparkEnv: Registering MapOutputTracker
+25/04/20 21:28:39 INFO SparkEnv: Registering BlockManagerMaster
+25/04/20 21:28:39 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+25/04/20 21:28:39 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+25/04/20 21:28:39 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+25/04/20 21:28:39 INFO DiskBlockManager: Created local directory at /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/blockmgr-e05f28ec-8ca8-486a-903c-3e896ee5a5fa
+25/04/20 21:28:39 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+25/04/20 21:28:39 INFO SparkEnv: Registering OutputCommitCoordinator
+25/04/20 21:28:39 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+25/04/20 21:28:39 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar at spark://192.168.114.17:58426/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/mysql_mysql-connector-java-8.0.28.jar at spark://192.168.114.17:58426/jars/mysql_mysql-connector-java-8.0.28.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar at spark://192.168.114.17:58426/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.apache.kafka_kafka-clients-2.8.1.jar at spark://192.168.114.17:58426/jars/org.apache.kafka_kafka-clients-2.8.1.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://192.168.114.17:58426/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://192.168.114.17:58426/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.spark-project.spark_unused-1.0.0.jar at spark://192.168.114.17:58426/jars/org.spark-project.spark_unused-1.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar at spark://192.168.114.17:58426/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar at spark://192.168.114.17:58426/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar at spark://192.168.114.17:58426/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.slf4j_slf4j-api-1.7.32.jar at spark://192.168.114.17:58426/jars/org.slf4j_slf4j-api-1.7.32.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar at spark://192.168.114.17:58426/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar at spark://192.168.114.17:58426/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added JAR file:///Users/mohan/.ivy2/jars/com.google.protobuf_protobuf-java-3.11.4.jar at spark://192.168.114.17:58426/jars/com.google.protobuf_protobuf-java-3.11.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar at file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/mysql_mysql-connector-java-8.0.28.jar at file:///Users/mohan/.ivy2/jars/mysql_mysql-connector-java-8.0.28.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/mysql_mysql-connector-java-8.0.28.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/mysql_mysql-connector-java-8.0.28.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar at file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.apache.kafka_kafka-clients-2.8.1.jar at file:///Users/mohan/.ivy2/jars/org.apache.kafka_kafka-clients-2.8.1.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.apache.kafka_kafka-clients-2.8.1.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.kafka_kafka-clients-2.8.1.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at file:///Users/mohan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.code.findbugs_jsr305-3.0.0.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar at file:///Users/mohan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.commons_commons-pool2-2.11.1.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.spark-project.spark_unused-1.0.0.jar at file:///Users/mohan/.ivy2/jars/org.spark-project.spark_unused-1.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.spark-project.spark_unused-1.0.0.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.spark-project.spark_unused-1.0.0.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar at file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar at file:///Users/mohan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.lz4_lz4-java-1.8.0.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar at file:///Users/mohan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.xerial.snappy_snappy-java-1.1.8.4.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.slf4j_slf4j-api-1.7.32.jar at file:///Users/mohan/.ivy2/jars/org.slf4j_slf4j-api-1.7.32.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.slf4j_slf4j-api-1.7.32.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.slf4j_slf4j-api-1.7.32.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar at file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-api-3.3.2.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar at file:///Users/mohan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/commons-logging_commons-logging-1.1.3.jar
+25/04/20 21:28:39 INFO SparkContext: Added file file:///Users/mohan/.ivy2/jars/com.google.protobuf_protobuf-java-3.11.4.jar at file:///Users/mohan/.ivy2/jars/com.google.protobuf_protobuf-java-3.11.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Copying /Users/mohan/.ivy2/jars/com.google.protobuf_protobuf-java-3.11.4.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.protobuf_protobuf-java-3.11.4.jar
+25/04/20 21:28:39 INFO Executor: Starting executor ID driver on host 192.168.114.17
+25/04/20 21:28:39 INFO Executor: OS info Mac OS X, 15.4.1, aarch64
+25/04/20 21:28:39 INFO Executor: Java version 21.0.2
+25/04/20 21:28:39 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+25/04/20 21:28:39 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@119394d5 for default.
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.xerial.snappy_snappy-java-1.1.8.4.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/com.google.protobuf_protobuf-java-3.11.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/com.google.protobuf_protobuf-java-3.11.4.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.protobuf_protobuf-java-3.11.4.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.spark-project.spark_unused-1.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.spark-project.spark_unused-1.0.0.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.spark-project.spark_unused-1.0.0.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.commons_commons-pool2-2.11.1.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/mysql_mysql-connector-java-8.0.28.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/mysql_mysql-connector-java-8.0.28.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/mysql_mysql-connector-java-8.0.28.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.code.findbugs_jsr305-3.0.0.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/commons-logging_commons-logging-1.1.3.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-api-3.3.2.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.lz4_lz4-java-1.8.0.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.apache.kafka_kafka-clients-2.8.1.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.apache.kafka_kafka-clients-2.8.1.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.kafka_kafka-clients-2.8.1.jar
+25/04/20 21:28:39 INFO Executor: Fetching file:///Users/mohan/.ivy2/jars/org.slf4j_slf4j-api-1.7.32.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: /Users/mohan/.ivy2/jars/org.slf4j_slf4j-api-1.7.32.jar has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.slf4j_slf4j-api-1.7.32.jar
+25/04/20 21:28:39 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO TransportClientFactory: Successfully created connection to /192.168.114.17:58426 after 20 ms (0 ms spent in bootstraps)
+25/04/20 21:28:39 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp1665724108999968987.tmp
+25/04/20 21:28:39 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp1665724108999968987.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar
+25/04/20 21:28:39 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-sql-kafka-0-10_2.12-3.3.2.jar to class loader default
+25/04/20 21:28:39 INFO Executor: Fetching spark://192.168.114.17:58426/jars/com.google.protobuf_protobuf-java-3.11.4.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Fetching spark://192.168.114.17:58426/jars/com.google.protobuf_protobuf-java-3.11.4.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp2840598231202587839.tmp
+25/04/20 21:28:39 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp2840598231202587839.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.protobuf_protobuf-java-3.11.4.jar
+25/04/20 21:28:39 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.protobuf_protobuf-java-3.11.4.jar to class loader default
+25/04/20 21:28:39 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:39 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.apache.hadoop_hadoop-client-api-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp3421222097159461639.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp3421222097159461639.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-api-3.3.2.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-api-3.3.2.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.xerial.snappy_snappy-java-1.1.8.4.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp16446832413790438134.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp16446832413790438134.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.xerial.snappy_snappy-java-1.1.8.4.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.xerial.snappy_snappy-java-1.1.8.4.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp14340368881990279793.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp14340368881990279793.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.3.2.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp12530498221709732344.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp12530498221709732344.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.hadoop_hadoop-client-runtime-3.3.2.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/mysql_mysql-connector-java-8.0.28.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/mysql_mysql-connector-java-8.0.28.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp14963893430257165635.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp14963893430257165635.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/mysql_mysql-connector-java-8.0.28.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/mysql_mysql-connector-java-8.0.28.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.lz4_lz4-java-1.8.0.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp5933169863372498381.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp5933169863372498381.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.lz4_lz4-java-1.8.0.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.lz4_lz4-java-1.8.0.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/commons-logging_commons-logging-1.1.3.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp237930930861186630.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp237930930861186630.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/commons-logging_commons-logging-1.1.3.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/commons-logging_commons-logging-1.1.3.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.spark-project.spark_unused-1.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.spark-project.spark_unused-1.0.0.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp6887608880245484696.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp6887608880245484696.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.spark-project.spark_unused-1.0.0.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.spark-project.spark_unused-1.0.0.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.apache.commons_commons-pool2-2.11.1.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp11984449063849807868.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp11984449063849807868.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.commons_commons-pool2-2.11.1.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.commons_commons-pool2-2.11.1.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.slf4j_slf4j-api-1.7.32.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.slf4j_slf4j-api-1.7.32.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp15654587986721021649.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp15654587986721021649.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.slf4j_slf4j-api-1.7.32.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.slf4j_slf4j-api-1.7.32.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/org.apache.kafka_kafka-clients-2.8.1.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/org.apache.kafka_kafka-clients-2.8.1.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp12736940703517762753.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp12736940703517762753.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.kafka_kafka-clients-2.8.1.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/org.apache.kafka_kafka-clients-2.8.1.jar to class loader default
+25/04/20 21:28:40 INFO Executor: Fetching spark://192.168.114.17:58426/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1745164719182
+25/04/20 21:28:40 INFO Utils: Fetching spark://192.168.114.17:58426/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp3014486161322373278.tmp
+25/04/20 21:28:40 INFO Utils: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/fetchFileTemp3014486161322373278.tmp has been previously copied to /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.code.findbugs_jsr305-3.0.0.jar
+25/04/20 21:28:40 INFO Executor: Adding file:/private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/spark-2538c5af-0ad6-483b-984b-1c975d5ea9a0/userFiles-f381bc77-4a15-460d-98bb-9bf8904069c2/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+25/04/20 21:28:40 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 58446.
+25/04/20 21:28:40 INFO NettyBlockTransferService: Server created on 192.168.114.17:58446
+25/04/20 21:28:40 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/04/20 21:28:40 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.114.17, 58446, None)
+25/04/20 21:28:40 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.114.17:58446 with 434.4 MiB RAM, BlockManagerId(driver, 192.168.114.17, 58446, None)
+25/04/20 21:28:40 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.114.17, 58446, None)
+25/04/20 21:28:40 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.114.17, 58446, None)
+25/04/20 21:28:41 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/temporary-374695fd-afdf-47ba-a355-2b0b5f70e843. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+25/04/20 21:28:41 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+25/04/20 21:28:41 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /private/var/folders/c_/mj1k6bxx495067k306984dsm0000gn/T/temporary-ac3b9be9-4d9a-4392-abee-5d94c8abc32a. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+25/04/20 21:28:41 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'key.deserializer' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'key.deserializer' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'value.deserializer' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'enable.auto.commit' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'value.deserializer' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'max.poll.records' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'enable.auto.commit' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'auto.offset.reset' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'max.poll.records' was supplied but isn't a known config.
+25/04/20 21:28:41 WARN AdminClientConfig: The configuration 'auto.offset.reset' was supplied but isn't a known config.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------+---------+-------+--------+--------+-----+--------+
+|user_id|timestamp|content|hashtags|location|likes|retweets|
++-------+---------+-------+--------+--------+-----+--------+
++-------+---------+-------+--------+--------+-----+--------+
+
+25/04/20 21:28:44 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+25/04/20 21:28:50 WARN GarbageCollectionMetrics: To enable non-built-in garbage collector(s) List(G1 Concurrent GC), users should configure it(them) to spark.eventLog.gcMetrics.youngGenerationGarbageCollectors or spark.eventLog.gcMetrics.oldGenerationGarbageCollectors
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user59|2025-04-20 21:28:42|Everyone should k...|      [tech, sports]|Washington DC|  977|     144|
+| user60|2025-04-20 21:28:42|Learning more abo...|           [bigdata]|      Seattle|  639|     221|
+| user49|2025-04-20 21:28:42|Interesting persp...|           [fitness]|Washington DC|   36|      42|
+|  user2|2025-04-20 21:28:43|Everyone should k...|      [tech, movies]|      Seattle|  692|     194|
+|  user2|2025-04-20 21:28:43|Interesting persp...|[food, python, ML...|Washington DC|  983|      21|
+| user37|2025-04-20 21:28:43|Breaking news abo...|          [news, ML]|       Denver|  307|     283|
+| user25|2025-04-20 21:28:44|Interesting persp...|       [fashion, AI]|       Austin|  130|      31|
+| user21|2025-04-20 21:28:44|Everyone should k...|[science, fashion...|       Austin|  682|       8|
+| user37|2025-04-20 21:28:44|Learning more abo...|       [datascience]|       Denver|  862|      55|
+| user86|2025-04-20 21:28:44|Learning more abo...|[kafka, science, ...|      Chicago|  249|      82|
+| user47|2025-04-20 21:28:45|Interesting persp...|[streaming, bigda...|       Boston|  456|     185|
+| user98|2025-04-20 21:28:45|Learning more abo...|[trending, tech, ...|  Los Angeles|  804|     103|
+| user12|2025-04-20 21:28:45|Here's my take on...|   [food, streaming]|        Miami|  160|     256|
+| user38|2025-04-20 21:28:45|Just shared my th...|        [travel, AI]|      Chicago|  507|     107|
+| user28|2025-04-20 21:28:46|Just shared my th...|[ML, movies, stre...|San Francisco|  557|     163|
+| user85|2025-04-20 21:28:46|Here's my take on...|             [cloud]|  Los Angeles|   85|     239|
+| user88|2025-04-20 21:28:46|Can't believe wha...| [analytics, travel]|       Boston|  841|      56|
+| user65|2025-04-20 21:28:46|Breaking news abo...|[datascience, clo...|      Chicago|  219|     170|
+| user84|2025-04-20 21:28:47|Everyone should k...|[travel, trending...|San Francisco|  341|     136|
+| user31|2025-04-20 21:28:47|Just shared my th...|[sports, spark, d...|       Austin|  616|      72|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user16|2025-04-20 21:29:00|Can't believe wha...|[cloud, tech, mov...|       Austin|  367|      58|
+| user40|2025-04-20 21:29:00|Just shared my th...|[bigdata, educati...|San Francisco|  413|     139|
+| user14|2025-04-20 21:29:00|Interesting persp...|[analytics, trave...|     New York|  385|     289|
+| user57|2025-04-20 21:29:01|Breaking news abo...|       [datascience]|      Chicago|   92|     191|
+| user50|2025-04-20 21:29:01|Breaking news abo...|[kafka, fitness, ...|Washington DC|  420|      58|
+| user88|2025-04-20 21:29:01|Can't believe wha...|[music, travel, e...|        Miami|  835|     271|
+| user92|2025-04-20 21:29:02|Just shared my th...|        [AI, sports]|       Austin|  270|      67|
+| user96|2025-04-20 21:29:02|Excited to explor...|   [environment, AI]|San Francisco|   96|     243|
+| user64|2025-04-20 21:29:02|Interesting persp...|[python, movies, ...|       Denver|  714|     286|
+| user72|2025-04-20 21:29:03|Interesting persp...|[news, bigdata, t...|        Miami|  522|     229|
+| user69|2025-04-20 21:29:03|Amazing developme...|[analytics, food,...|     New York|  879|     290|
+| user15|2025-04-20 21:29:03|Excited to explor...|[environment, tre...|      Chicago|   31|     125|
+| user19|2025-04-20 21:29:03|Breaking news abo...|[programming, spo...|     New York|  965|      65|
+| user62|2025-04-20 21:29:04|Interesting persp...|[science, news, t...|        Miami|  888|     273|
+| user84|2025-04-20 21:29:04|Interesting persp...|[analytics, progr...|        Miami|  590|     295|
+| user28|2025-04-20 21:29:04|Here's my take on...|[trending, music,...|      Seattle|  884|     210|
+| user48|2025-04-20 21:29:05|Interesting persp...|[music, streaming...|      Chicago|  622|     274|
+| user17|2025-04-20 21:29:05|Just shared my th...|[ML, fitness, spark]|Washington DC|  257|     203|
+| user49|2025-04-20 21:29:05|Can't believe wha...|[tech, AI, educat...|      Seattle|  305|     266|
+| user91|2025-04-20 21:29:05|Just shared my th...|[streaming, sport...|       Denver|  750|     245|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user37|2025-04-20 21:30:00|Everyone should k...|         [education]|     New York|  215|      31|
+| user74|2025-04-20 21:30:00|What do you think...|[health, programm...|  Los Angeles|  956|     271|
+| user80|2025-04-20 21:30:00|Can't believe wha...|[streaming, news,...|San Francisco|  602|     200|
+| user43|2025-04-20 21:30:01|Breaking news abo...|[streaming, envir...|       Austin|  641|     261|
+| user38|2025-04-20 21:30:01|Here's my take on...|              [java]|San Francisco|  851|     218|
+| user26|2025-04-20 21:30:01|Everyone should k...|[java, analytics,...|      Seattle|  825|      51|
+| user95|2025-04-20 21:30:02|Everyone should k...|[database, sports...|       Austin|  705|     171|
+| user55|2025-04-20 21:30:02|Breaking news abo...|    [science, kafka]|  Los Angeles|  876|       6|
+| user49|2025-04-20 21:30:02|Just shared my th...|[programming, fit...|  Los Angeles|  742|     217|
+| user32|2025-04-20 21:30:02|Interesting persp...|[science, program...|        Miami|  244|     124|
+| user58|2025-04-20 21:30:02|Excited to explor...|[environment, sci...|        Miami|   44|     185|
+| user28|2025-04-20 21:30:03|Breaking news abo...|[python, kafka, s...|     New York|  723|     239|
+| user44|2025-04-20 21:30:03|Here's my take on...|[bigdata, trendin...|      Seattle|   65|     187|
+| user18|2025-04-20 21:30:03|What do you think...|[programming, ana...|  Los Angeles|  940|      17|
+| user99|2025-04-20 21:30:03|Interesting persp...|[spark, datascien...|     New York|  712|     192|
+| user48|2025-04-20 21:30:04|Here's my take on...|[python, bigdata,...|San Francisco|  517|      61|
+| user68|2025-04-20 21:30:04|What do you think...|[environment, pyt...|     New York|  102|     269|
+| user63|2025-04-20 21:30:04|Breaking news abo...|[AI, fitness, new...|       Boston|  776|     287|
+| user12|2025-04-20 21:30:04|Just shared my th...|[bigdata, tech, c...|       Austin|  389|     199|
+| user19|2025-04-20 21:30:05|What do you think...| [AI, health, kafka]|      Seattle|   59|     182|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user51|2025-04-20 21:31:00|Amazing developme...|         [analytics]|Washington DC|  979|     217|
+| user73|2025-04-20 21:31:00|Can't believe wha...|[java, travel, fo...|        Miami|  751|     150|
+| user34|2025-04-20 21:31:00|Learning more abo...|[environment, spa...|      Chicago|  755|     105|
+|  user5|2025-04-20 21:31:01|Amazing developme...|[music, sports, n...|      Seattle|  512|     249|
+| user95|2025-04-20 21:31:01|Learning more abo...|   [ML, AI, science]|       Austin|  847|     237|
+| user61|2025-04-20 21:31:01|Breaking news abo...|[trending, bigdat...|      Seattle|  544|      38|
+| user90|2025-04-20 21:31:01|Can't believe wha...|[programming, spo...|     New York|   53|      81|
+| user65|2025-04-20 21:31:02|Can't believe wha...|[spark, music, en...|Washington DC|  340|     240|
+| user48|2025-04-20 21:31:02|Can't believe wha...|              [java]|      Seattle|  429|      90|
+| user97|2025-04-20 21:31:02|Interesting persp...|    [health, python]|      Seattle|  562|      35|
+| user43|2025-04-20 21:31:03|Amazing developme...|[database, scienc...|Washington DC|  433|     131|
+| user61|2025-04-20 21:31:03|Just shared my th...|[bigdata, news, p...|       Austin|  745|     118|
+| user70|2025-04-20 21:31:03|Learning more abo...|[music, analytics...|      Seattle|  733|      34|
+|user100|2025-04-20 21:31:04|Here's my take on...|         [analytics]|  Los Angeles|  712|     142|
+| user30|2025-04-20 21:31:04|Here's my take on...|[java, trending, ...|       Boston|  560|      22|
+| user89|2025-04-20 21:31:05|Here's my take on...|[sports, python, ...|        Miami|  894|     161|
+| user25|2025-04-20 21:31:05|Everyone should k...|[database, enviro...|San Francisco|  503|      84|
+| user14|2025-04-20 21:31:05|Can't believe wha...|            [python]|      Chicago|   78|     212|
+| user58|2025-04-20 21:31:05|Interesting persp...|[sports, python, ...|       Boston|  338|      83|
+| user57|2025-04-20 21:31:06|Here's my take on...|        [travel, ML]|       Boston|  205|     229|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user86|2025-04-20 21:32:00|Can't believe wha...|[health, datascie...|     New York|  290|     117|
+| user52|2025-04-20 21:32:00|Excited to explor...|[AI, programming,...|       Austin|  173|     265|
+| user15|2025-04-20 21:32:00|What do you think...|            [python]|        Miami|  819|     161|
+| user47|2025-04-20 21:32:00|Everyone should k...|[spark, trending,...|       Denver|   67|     170|
+| user14|2025-04-20 21:32:01|What do you think...|    [python, health]|        Miami|  865|     147|
+| user33|2025-04-20 21:32:01|Amazing developme...|[spark, education...|       Austin|  479|     242|
+|  user1|2025-04-20 21:32:02|Amazing developme...|[programming, AI,...|        Miami|  773|     258|
+| user70|2025-04-20 21:32:02|Excited to explor...|[trending, cloud,...|     New York|  342|      69|
+| user62|2025-04-20 21:32:02|Everyone should k...|             [music]|       Denver|  707|     212|
+| user39|2025-04-20 21:32:02|Amazing developme...|[food, movies, st...|       Austin|    9|     168|
+| user11|2025-04-20 21:32:03|Can't believe wha...|[trending, fitnes...|       Denver|  142|     200|
+| user55|2025-04-20 21:32:03|Learning more abo...|          [trending]|       Boston|  652|      93|
+| user84|2025-04-20 21:32:03|Here's my take on...|[food, streaming,...|       Austin|  699|     116|
+| user95|2025-04-20 21:32:04|Everyone should k...|    [sports, movies]|Washington DC|  664|     289|
+|  user7|2025-04-20 21:32:04|Breaking news abo...|            [travel]|        Miami|  691|     261|
+| user50|2025-04-20 21:32:04|Can't believe wha...|[science, program...|Washington DC|  933|     176|
+| user65|2025-04-20 21:32:05|Interesting persp...|[programming, spa...|     New York|  481|     220|
+| user13|2025-04-20 21:32:05|Can't believe wha...|[music, environme...|     New York|  476|     285|
+| user57|2025-04-20 21:32:06|Interesting persp...|[AI, food, stream...|      Seattle|  641|      70|
+| user12|2025-04-20 21:32:06|Can't believe wha...|[datascience, kafka]|       Denver|  800|     126|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 6
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user82|2025-04-20 21:33:00|What do you think...|[movies, fashion,...|      Chicago|  334|      97|
+| user94|2025-04-20 21:33:00|Interesting persp...|[java, health, en...|     New York|  379|     261|
+| user41|2025-04-20 21:33:00|Here's my take on...|              [food]|        Miami|  461|     127|
+| user44|2025-04-20 21:33:01|What do you think...| [science, trending]|San Francisco|  901|     238|
+| user45|2025-04-20 21:33:01|Here's my take on...|[trending, music,...|San Francisco|  152|      92|
+| user73|2025-04-20 21:33:01|Can't believe wha...|[tech, trending, ...|San Francisco|  428|     124|
+| user28|2025-04-20 21:33:02|Breaking news abo...|[ML, environment,...|San Francisco|  213|     111|
+| user89|2025-04-20 21:33:02|Just shared my th...|           [science]|      Seattle|  764|     117|
+| user24|2025-04-20 21:33:02|Interesting persp...|       [programming]|     New York|   29|     288|
+| user27|2025-04-20 21:33:02|Excited to explor...|             [music]|       Austin|   73|     216|
+|  user9|2025-04-20 21:33:02|Here's my take on...|[environment, dat...|  Los Angeles|  775|     153|
+| user90|2025-04-20 21:33:03|Excited to explor...|[health, fitness,...|        Miami|  923|      90|
+| user40|2025-04-20 21:33:03|Here's my take on...| [fashion, database]|        Miami|  141|     102|
+| user14|2025-04-20 21:33:03|Here's my take on...|[education, spark...|      Chicago|  140|     141|
+| user65|2025-04-20 21:33:04|Learning more abo...|[bigdata, fitness...|      Seattle|  312|     103|
+| user99|2025-04-20 21:33:04|Learning more abo...|[java, kafka, dat...|      Seattle|  600|       1|
+| user22|2025-04-20 21:33:04|Just shared my th...|[kafka, food, hea...|       Austin|  658|     226|
+| user17|2025-04-20 21:33:05|Can't believe wha...|[fitness, food, e...|     New York|   41|     233|
+| user75|2025-04-20 21:33:05|What do you think...|           [science]|       Boston|   51|       9|
+| user57|2025-04-20 21:33:05|What do you think...|             [kafka]|San Francisco|   76|     277|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 7
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user88|2025-04-20 21:34:00|Interesting persp...|[datascience, env...|      Chicago|  999|     136|
+| user55|2025-04-20 21:34:00|Learning more abo...|[python, news, st...|       Denver|  922|     124|
+| user44|2025-04-20 21:34:00|Everyone should k...|  [kafka, analytics]|       Austin|  248|     278|
+| user55|2025-04-20 21:34:01|Here's my take on...|          [database]|  Los Angeles|  885|      86|
+| user47|2025-04-20 21:34:01|Interesting persp...|[music, news, kaf...|        Miami|  575|     180|
+| user69|2025-04-20 21:34:01|Excited to explor...|    [movies, health]|San Francisco|  938|     141|
+| user99|2025-04-20 21:34:01|Everyone should k...|[music, streaming...|Washington DC|   28|      75|
+| user68|2025-04-20 21:34:01|What do you think...|[kafka, education...|San Francisco|  814|     137|
+| user58|2025-04-20 21:34:02|Amazing developme...|[analytics, spark...|      Seattle|  933|     103|
+| user58|2025-04-20 21:34:02|Interesting persp...|[environment, clo...|      Seattle|   48|     146|
+| user75|2025-04-20 21:34:02|Here's my take on...|[news, datascienc...|San Francisco|  819|     247|
+| user77|2025-04-20 21:34:02|Breaking news abo...|  [trending, python]|        Miami|  372|     242|
+| user80|2025-04-20 21:34:03|Can't believe wha...|            [travel]|      Seattle|  308|     213|
+| user50|2025-04-20 21:34:03|What do you think...|[food, music, env...|      Seattle|  568|     110|
+| user80|2025-04-20 21:34:03|Interesting persp...|[datascience, tra...|        Miami|  100|     295|
+| user99|2025-04-20 21:34:03|Excited to explor...|[sports, trending...|       Denver|  780|      83|
+| user60|2025-04-20 21:34:04|Interesting persp...|[tech, analytics,...|     New York|  407|     213|
+| user61|2025-04-20 21:34:04|Just shared my th...|             [kafka]|       Austin|  745|     257|
+| user76|2025-04-20 21:34:04|Just shared my th...|[news, science, f...|       Denver|  652|      56|
+| user92|2025-04-20 21:34:05|Can't believe wha...|[news, movies, ML...|      Seattle|  318|     141|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 8
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user13|2025-04-20 21:35:00|Here's my take on...|[travel, movies, ...|       Austin|  700|     261|
+| user11|2025-04-20 21:35:00|Amazing developme...|         [streaming]|       Denver|  916|     205|
+| user31|2025-04-20 21:35:00|Here's my take on...|   [database, kafka]|San Francisco|  856|      90|
+| user69|2025-04-20 21:35:00|Can't believe wha...|[trending, java, ...|      Chicago|  974|      78|
+| user55|2025-04-20 21:35:01|Can't believe wha...|[datascience, tra...|        Miami|  988|     109|
+|  user2|2025-04-20 21:35:01|Amazing developme...| [movies, streaming]|      Seattle|  968|      26|
+| user14|2025-04-20 21:35:01|Amazing developme...|[food, education,...|       Austin|  881|      94|
+| user76|2025-04-20 21:35:01|Here's my take on...|  [database, python]|San Francisco|  470|     232|
+| user62|2025-04-20 21:35:02|Can't believe wha...|         [streaming]|      Seattle|  255|       4|
+| user90|2025-04-20 21:35:02|Learning more abo...|         [kafka, AI]|       Austin|  190|     127|
+| user35|2025-04-20 21:35:02|Learning more abo...|            [python]|       Denver|  112|     243|
+| user68|2025-04-20 21:35:03|Excited to explor...|     [cloud, sports]|       Austin|  733|     140|
+| user43|2025-04-20 21:35:03|Amazing developme...|[cloud, environme...|       Austin|  835|      91|
+| user41|2025-04-20 21:35:03|Here's my take on...|          [AI, tech]|       Denver|  595|     159|
+| user71|2025-04-20 21:35:03|Just shared my th...|[music, python, a...|Washington DC|  533|     134|
+| user22|2025-04-20 21:35:04|Interesting persp...|[science, program...|      Seattle|  754|      97|
+| user31|2025-04-20 21:35:04|Here's my take on...|         [streaming]|  Los Angeles|  406|     108|
+| user77|2025-04-20 21:35:04|Breaking news abo...|[sports, programm...|  Los Angeles|  110|     269|
+|  user9|2025-04-20 21:35:05|Breaking news abo...|[kafka, movies, s...|       Austin|  435|     171|
+| user36|2025-04-20 21:35:05|Here's my take on...|       [datascience]|       Denver|  449|      78|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 9
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user12|2025-04-20 21:36:00|What do you think...|           [fitness]|     New York|  735|     116|
+| user86|2025-04-20 21:36:00|Excited to explor...|          [database]|  Los Angeles|   50|     108|
+| user23|2025-04-20 21:36:00|Interesting persp...|[spark, java, music]|      Seattle|  406|      40|
+| user23|2025-04-20 21:36:01|Here's my take on...|     [travel, spark]|San Francisco|  878|     112|
+| user75|2025-04-20 21:36:01|What do you think...|                [AI]|        Miami|  203|     178|
+|  user9|2025-04-20 21:36:01|Can't believe wha...|[database, java, ...|  Los Angeles|  673|      35|
+| user31|2025-04-20 21:36:02|Excited to explor...|     [python, kafka]|      Chicago|  284|     272|
+| user65|2025-04-20 21:36:02|Interesting persp...|[analytics, kafka...|       Denver|  791|     221|
+| user14|2025-04-20 21:36:02|Just shared my th...|[health, bigdata,...|San Francisco|  835|      93|
+|  user4|2025-04-20 21:36:03|Can't believe wha...|[ML, sports, kafk...|      Chicago|  621|      28|
+| user20|2025-04-20 21:36:03|Learning more abo...|       [datascience]|       Austin|  692|     155|
+|  user4|2025-04-20 21:36:04|Here's my take on...|[trending, tech, ...|       Denver|  876|     145|
+| user21|2025-04-20 21:36:04|Amazing developme...|[travel, python, ...|       Austin|  921|     228|
+| user97|2025-04-20 21:36:04|Here's my take on...|             [cloud]|      Chicago|    8|     176|
+| user25|2025-04-20 21:36:04|Just shared my th...|[fashion, travel,...|       Boston|  765|      61|
+|  user7|2025-04-20 21:36:05|Learning more abo...|             [spark]|        Miami|  363|     299|
+|user100|2025-04-20 21:36:05|Interesting persp...|[programming, edu...|Washington DC|  209|     276|
+| user78|2025-04-20 21:36:05|Everyone should k...|              [food]|      Seattle|  146|     256|
+| user10|2025-04-20 21:36:06|Everyone should k...|             [music]|      Seattle|  777|     228|
+| user56|2025-04-20 21:36:06|Interesting persp...|[spark, database,...|       Austin|  996|     130|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 10
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user58|2025-04-20 21:37:00|Excited to explor...|[music, education...|        Miami|  694|     214|
+| user81|2025-04-20 21:37:00|Interesting persp...|[ML, sports, health]|San Francisco|  234|     179|
+| user86|2025-04-20 21:37:00|Amazing developme...|[kafka, tech, big...|      Seattle|  216|     279|
+| user65|2025-04-20 21:37:01|Learning more abo...|[streaming, music...|      Chicago|  432|      14|
+| user96|2025-04-20 21:37:01|What do you think...|           [fitness]|     New York|  285|      31|
+| user71|2025-04-20 21:37:02|Everyone should k...|                [ML]|      Seattle|   76|     253|
+| user26|2025-04-20 21:37:02|What do you think...|[food, fashion, s...|     New York|  788|     145|
+| user38|2025-04-20 21:37:02|Just shared my th...|[travel, datascie...|      Chicago|  939|     130|
+| user81|2025-04-20 21:37:03|Breaking news abo...|[datascience, big...|       Boston|  717|     253|
+| user81|2025-04-20 21:37:03|Breaking news abo...|             [cloud]|        Miami|   98|     183|
+| user50|2025-04-20 21:37:03|Learning more abo...|       [news, kafka]|       Denver|  478|     254|
+| user61|2025-04-20 21:37:03|What do you think...|[environment, big...|     New York|  747|     204|
+| user41|2025-04-20 21:37:04|Can't believe wha...|            [health]|        Miami|  205|     225|
+|  user6|2025-04-20 21:37:04|Here's my take on...|[kafka, food, fas...|       Boston|  960|      37|
+| user34|2025-04-20 21:37:04|Interesting persp...|[health, java, pr...|       Boston|  889|     200|
+|  user3|2025-04-20 21:37:05|Here's my take on...|[python, environm...|        Miami|   44|     165|
+| user91|2025-04-20 21:37:05|Breaking news abo...|[kafka, cloud, fo...|     New York|  427|     187|
+| user80|2025-04-20 21:37:05|Interesting persp...|     [bigdata, food]|        Miami|  102|     138|
+| user15|2025-04-20 21:37:05|Amazing developme...|[java, analytics,...|San Francisco|  303|      31|
+| user47|2025-04-20 21:37:06|Amazing developme...|          [ML, tech]|       Boston|  350|     154|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 11
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user76|2025-04-20 21:38:00|Learning more abo...|      [food, python]|Washington DC|  995|     144|
+| user60|2025-04-20 21:38:00|Breaking news abo...|       [environment]|       Denver|  327|     229|
+| user89|2025-04-20 21:38:00|Interesting persp...|[ML, spark, fitness]|       Boston|  904|      71|
+| user14|2025-04-20 21:38:00|Can't believe wha...|              [java]|     New York|  489|     253|
+| user47|2025-04-20 21:38:01|Can't believe wha...|[java, trending, ...|        Miami|  347|     147|
+| user28|2025-04-20 21:38:01|Interesting persp...|[sports, health, ...|        Miami|  107|     236|
+| user67|2025-04-20 21:38:01|Excited to explor...|        [AI, travel]|      Chicago|   62|     222|
+| user56|2025-04-20 21:38:02|Here's my take on...|            [sports]|     New York|  783|      35|
+| user31|2025-04-20 21:38:02|Interesting persp...|[streaming, java,...|      Seattle|  982|     189|
+| user79|2025-04-20 21:38:02|Breaking news abo...|            [python]|  Los Angeles|   52|      61|
+| user18|2025-04-20 21:38:03|Excited to explor...|[database, progra...|Washington DC|  821|     248|
+| user83|2025-04-20 21:38:03|Amazing developme...|[education, sport...|      Seattle|  334|     243|
+| user73|2025-04-20 21:38:04|What do you think...|    [trending, tech]|     New York|  326|     108|
+| user94|2025-04-20 21:38:04|Interesting persp...|         [analytics]|      Seattle|  405|     180|
+| user60|2025-04-20 21:38:04|Can't believe wha...|     [fashion, food]|      Chicago|   81|     299|
+| user60|2025-04-20 21:38:05|What do you think...|              [news]|  Los Angeles|  280|      32|
+| user34|2025-04-20 21:38:05|Just shared my th...|              [food]|  Los Angeles|  899|      69|
+| user89|2025-04-20 21:38:06|Everyone should k...| [database, fitness]|      Seattle|  613|     209|
+| user48|2025-04-20 21:38:06|Learning more abo...|[analytics, AI, t...|San Francisco|  859|     198|
+| user96|2025-04-20 21:38:06|Amazing developme...|[education, analy...|       Boston|  238|     254|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 12
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user18|2025-04-20 21:39:00|Interesting persp...|           [bigdata]|      Chicago|  442|     280|
+| user82|2025-04-20 21:39:00|Learning more abo...|    [python, sports]|       Austin|  139|     253|
+|  user7|2025-04-20 21:39:00|What do you think...|[cloud, news, edu...|       Austin|  512|     234|
+| user57|2025-04-20 21:39:01|What do you think...|[AI, programming,...|       Austin|  367|     160|
+| user96|2025-04-20 21:39:01|Interesting persp...|[trending, enviro...|       Boston|  254|     169|
+| user90|2025-04-20 21:39:01|Just shared my th...|[programming, fas...|       Austin|  575|     239|
+| user49|2025-04-20 21:39:02|Amazing developme...|[programming, spo...|       Austin|   55|     273|
+|  user8|2025-04-20 21:39:02|What do you think...|            [health]|        Miami|  404|      48|
+| user37|2025-04-20 21:39:03|Everyone should k...|     [bigdata, tech]|Washington DC|  981|     175|
+| user51|2025-04-20 21:39:03|Excited to explor...|[python, database...|       Denver|  781|     201|
+| user55|2025-04-20 21:39:03|Can't believe wha...|[bigdata, food, t...|Washington DC|  733|      37|
+| user93|2025-04-20 21:39:03|Interesting persp...|[sports, programm...|        Miami|   89|     152|
+| user44|2025-04-20 21:39:04|Interesting persp...|             [cloud]|        Miami|  500|     147|
+| user22|2025-04-20 21:39:04|Here's my take on...|           [fashion]|     New York|  534|       2|
+| user57|2025-04-20 21:39:04|Interesting persp...|       [programming]|      Seattle|  319|      91|
+| user41|2025-04-20 21:39:05|Can't believe wha...|              [food]|       Boston|    3|     222|
+|  user7|2025-04-20 21:39:05|Excited to explor...|              [news]|        Miami|  955|     152|
+| user77|2025-04-20 21:39:05|Amazing developme...|     [sports, cloud]|San Francisco|  182|     141|
+|  user2|2025-04-20 21:39:06|Just shared my th...|[environment, edu...|      Chicago|  933|     278|
+| user93|2025-04-20 21:39:06|Can't believe wha...|       [tech, music]|Washington DC|   43|     154|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 13
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user15|2025-04-20 21:40:00|Interesting persp...| [education, sports]|San Francisco|  906|     109|
+| user52|2025-04-20 21:40:00|Interesting persp...|[movies, tech, fa...|     New York|  263|     282|
+| user37|2025-04-20 21:40:01|Amazing developme...|       [programming]|  Los Angeles|  522|     244|
+| user22|2025-04-20 21:40:01|Interesting persp...|[analytics, bigdata]|        Miami|  513|     123|
+| user75|2025-04-20 21:40:01|Breaking news abo...|[health, python, ...|  Los Angeles|  428|      60|
+|  user3|2025-04-20 21:40:01|Just shared my th...|[science, java, b...|       Austin|  686|      22|
+| user90|2025-04-20 21:40:02|Just shared my th...|[bigdata, environ...|        Miami|  554|       2|
+| user67|2025-04-20 21:40:02|Amazing developme...|[science, streami...|        Miami|  337|      93|
+| user49|2025-04-20 21:40:03|Everyone should k...|[fashion, python,...|      Seattle|  353|      86|
+| user95|2025-04-20 21:40:03|Can't believe wha...|           [fashion]|Washington DC|  805|     150|
+| user57|2025-04-20 21:40:03|Breaking news abo...|              [news]|      Seattle|  230|     251|
+| user75|2025-04-20 21:40:04|Learning more abo...|            [health]|San Francisco|  636|     185|
+| user71|2025-04-20 21:40:04|What do you think...|       [environment]|      Chicago|  143|      90|
+| user49|2025-04-20 21:40:04|Here's my take on...|                [AI]|     New York|   78|     127|
+| user56|2025-04-20 21:40:05|Interesting persp...|[health, movies, ...|       Boston|  208|     289|
+| user19|2025-04-20 21:40:05|Learning more abo...|            [python]|     New York|  948|     137|
+| user41|2025-04-20 21:40:05|Here's my take on...|[analytics, tech,...|        Miami|  289|     145|
+| user36|2025-04-20 21:40:06|Interesting persp...|[education, progr...|       Austin|  397|     188|
+| user38|2025-04-20 21:40:06|Just shared my th...|         [education]|     New York|  770|     127|
+| user75|2025-04-20 21:40:06|Just shared my th...|           [fitness]|Washington DC|  111|     164|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 14
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user48|2025-04-20 21:41:00|Can't believe wha...|     [fashion, news]|        Miami|  558|     168|
+|  user3|2025-04-20 21:41:00|Amazing developme...|[travel, bigdata,...|  Los Angeles|  432|     200|
+| user52|2025-04-20 21:41:00|Here's my take on...|       [music, java]|        Miami|  696|       5|
+| user86|2025-04-20 21:41:01|Just shared my th...|[programming, big...|      Seattle|  923|     161|
+| user95|2025-04-20 21:41:01|Can't believe wha...|[fitness, science...|San Francisco|  157|     134|
+| user35|2025-04-20 21:41:01|What do you think...|[education, trend...|       Austin|  831|      33|
+| user27|2025-04-20 21:41:02|What do you think...|[java, fashion, t...|       Denver|  745|      21|
+| user76|2025-04-20 21:41:02|Learning more abo...|   [fitness, health]|      Chicago|  990|     185|
+| user26|2025-04-20 21:41:03|Interesting persp...|         [cloud, ML]|  Los Angeles|  268|      45|
+| user54|2025-04-20 21:41:03|Excited to explor...|[fashion, travel,...|     New York|  300|     285|
+| user32|2025-04-20 21:41:03|Just shared my th...|[analytics, healt...|      Chicago|  886|     156|
+|  user1|2025-04-20 21:41:04|Here's my take on...|           [fitness]|  Los Angeles|  720|     181|
+| user19|2025-04-20 21:41:04|Here's my take on...|[food, kafka, tec...|        Miami|  546|      14|
+| user54|2025-04-20 21:41:04|Interesting persp...|          [trending]|      Seattle|  745|      70|
+|  user5|2025-04-20 21:41:05|Learning more abo...|[movies, environm...|      Chicago|  915|     279|
+| user62|2025-04-20 21:41:05|Amazing developme...|[kafka, spark, food]|      Seattle|   33|      42|
+| user96|2025-04-20 21:41:05|Can't believe wha...|[travel, kafka, f...|       Austin|   37|     226|
+| user97|2025-04-20 21:41:06|Breaking news abo...|           [fashion]|       Denver|  755|     181|
+|  user7|2025-04-20 21:41:06|Learning more abo...|[health, ML, spar...|      Chicago|  914|      97|
+| user54|2025-04-20 21:41:06|Can't believe wha...|       [food, music]|Washington DC|  954|     300|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 15
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user64|2025-04-20 21:42:00|Just shared my th...|[environment, mus...|       Austin|  341|      88|
+| user27|2025-04-20 21:42:00|Interesting persp...|[food, science, m...|       Denver|  525|     179|
+| user78|2025-04-20 21:42:00|Can't believe wha...|             [kafka]|      Chicago|  636|     270|
+| user49|2025-04-20 21:42:01|What do you think...|[fitness, movies,...|       Denver|  145|     185|
+| user28|2025-04-20 21:42:01|Everyone should k...|[fitness, ML, fas...|      Chicago|  684|     113|
+| user60|2025-04-20 21:42:02|Learning more abo...|[python, tech, da...|      Chicago|  521|      68|
+|  user9|2025-04-20 21:42:02|Breaking news abo...|[ML, health, clou...|       Denver|  555|      70|
+| user13|2025-04-20 21:42:02|Here's my take on...|[ML, fitness, clo...|  Los Angeles|  323|     129|
+| user77|2025-04-20 21:42:03|Everyone should k...|[datascience, sci...|San Francisco|   83|     156|
+| user92|2025-04-20 21:42:03|Here's my take on...|[trending, databa...|       Austin|  663|     122|
+| user19|2025-04-20 21:42:03|What do you think...|          [ML, food]|        Miami|  566|     157|
+| user96|2025-04-20 21:42:04|What do you think...|[streaming, analy...|  Los Angeles|  408|     118|
+| user88|2025-04-20 21:42:04|Just shared my th...|[fitness, education]|Washington DC|  680|     245|
+| user31|2025-04-20 21:42:04|What do you think...|[python, bigdata,...|     New York|  137|     100|
+|  user8|2025-04-20 21:42:05|Interesting persp...|  [food, news, java]|  Los Angeles|  321|     289|
+| user90|2025-04-20 21:42:05|Amazing developme...| [fashion, database]|  Los Angeles|  533|     174|
+| user16|2025-04-20 21:42:05|Interesting persp...|[health, tech, ja...|San Francisco|  129|     270|
+| user47|2025-04-20 21:42:05|Can't believe wha...|      [news, travel]|       Boston|  419|       8|
+| user13|2025-04-20 21:42:06|Amazing developme...|[analytics, AI, d...|       Denver|  229|     160|
+| user62|2025-04-20 21:42:06|Breaking news abo...|  [music, kafka, ML]|        Miami|  121|     142|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 16
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user67|2025-04-20 21:43:00|Interesting persp...|[programming, tec...|       Denver|  184|      25|
+| user25|2025-04-20 21:43:00|What do you think...|[trending, spark,...|       Denver|   35|     227|
+| user82|2025-04-20 21:43:00|Excited to explor...|     [food, science]|       Austin|  777|     178|
+|  user8|2025-04-20 21:43:01|Everyone should k...|[tech, bigdata, h...|       Denver|  594|      53|
+| user14|2025-04-20 21:43:01|Here's my take on...|[food, science, t...|     New York|  252|      26|
+| user86|2025-04-20 21:43:01|Excited to explor...|[sports, environm...|  Los Angeles|  716|     129|
+| user70|2025-04-20 21:43:01|Interesting persp...|[java, spark, str...|       Austin|  473|     127|
+| user51|2025-04-20 21:43:02|Amazing developme...|[sports, java, fi...|       Boston|  447|     154|
+| user55|2025-04-20 21:43:02|Everyone should k...|[python, sports, ...|Washington DC|  705|      40|
+| user62|2025-04-20 21:43:02|Interesting persp...|  [sports, trending]|     New York|  359|      95|
+| user59|2025-04-20 21:43:03|Here's my take on...|[movies, kafka, s...|       Austin|  413|       3|
+| user30|2025-04-20 21:43:03|Everyone should k...|[datascience, kafka]|        Miami|  248|     261|
+| user34|2025-04-20 21:43:03|Amazing developme...|[python, news, en...|      Chicago|  860|      76|
+| user25|2025-04-20 21:43:04|What do you think...|              [news]|      Chicago|  379|     212|
+| user63|2025-04-20 21:43:04|Excited to explor...|         [education]|       Denver|  624|     134|
+| user34|2025-04-20 21:43:04|What do you think...|[news, movies, en...|       Austin|  343|      23|
+|  user9|2025-04-20 21:43:05|Can't believe wha...|[kafka, cloud, tech]|       Austin|  230|     136|
+| user20|2025-04-20 21:43:05|Can't believe wha...|        [movies, ML]|        Miami|  170|     191|
+| user75|2025-04-20 21:43:06|Just shared my th...|             [spark]|      Seattle|  898|     263|
+| user51|2025-04-20 21:43:06|Learning more abo...|[movies, fashion,...|     New York|  561|      51|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 17
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user39|2025-04-20 21:44:00|Breaking news abo...|[music, kafka, ML...|       Denver|  995|     274|
+| user29|2025-04-20 21:44:00|Interesting persp...|        [travel, AI]|      Chicago|  300|      39|
+| user62|2025-04-20 21:44:01|What do you think...|[health, food, pr...|  Los Angeles|  619|     113|
+| user83|2025-04-20 21:44:01|Learning more abo...|   [database, kafka]|  Los Angeles|  397|     109|
+| user67|2025-04-20 21:44:01|Can't believe wha...|   [sports, fashion]|  Los Angeles|  308|     236|
+| user74|2025-04-20 21:44:01|Excited to explor...|  [music, streaming]|       Austin|  686|     264|
+| user24|2025-04-20 21:44:02|Can't believe wha...|[music, sports, f...|        Miami|  309|     210|
+| user91|2025-04-20 21:44:02|Here's my take on...|[food, fashion, m...|       Austin|  119|      18|
+| user36|2025-04-20 21:44:02|Everyone should k...|         [analytics]|      Chicago|  243|     186|
+| user64|2025-04-20 21:44:03|Interesting persp...|[fitness, bigdata...|  Los Angeles|  105|     128|
+| user20|2025-04-20 21:44:03|Interesting persp...|[python, analytic...|      Chicago|   68|     256|
+| user28|2025-04-20 21:44:03|What do you think...|      [movies, food]|        Miami|  317|      11|
+| user81|2025-04-20 21:44:04|Excited to explor...|[environment, mus...|        Miami|  187|      79|
+| user73|2025-04-20 21:44:04|Here's my take on...|[ML, AI, educatio...|      Seattle|   20|     250|
+|user100|2025-04-20 21:44:04|Learning more abo...|[health, environm...|       Boston|  134|     223|
+| user66|2025-04-20 21:44:05|Learning more abo...|[education, scien...|San Francisco|  763|     206|
+| user85|2025-04-20 21:44:05|Learning more abo...|[spark, database,...|San Francisco|  794|     280|
+| user35|2025-04-20 21:44:05|Excited to explor...|       [environment]|      Chicago|  623|     291|
+| user33|2025-04-20 21:44:06|Everyone should k...|[analytics, fashion]|  Los Angeles|   72|     152|
+| user92|2025-04-20 21:44:06|Everyone should k...|[AI, education, s...|Washington DC|  301|     200|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 18
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user75|2025-04-20 21:45:00|Just shared my th...|[education, ML, m...|  Los Angeles|  310|     266|
+| user65|2025-04-20 21:45:00|Can't believe wha...|[ML, sports, movi...|San Francisco|  299|      31|
+| user90|2025-04-20 21:45:00|Interesting persp...|[bigdata, education]|      Seattle|  258|      76|
+| user21|2025-04-20 21:45:01|Interesting persp...|[java, database, ...|       Denver|  262|     248|
+| user76|2025-04-20 21:45:01|Learning more abo...|[travel, movies, ...|      Chicago|  259|      11|
+| user34|2025-04-20 21:45:02|Learning more abo...|[trending, travel...|     New York|  686|     263|
+| user52|2025-04-20 21:45:02|What do you think...|[programming, clo...|San Francisco|  667|     137|
+|  user1|2025-04-20 21:45:02|Everyone should k...|[news, datascienc...|      Seattle|  868|     273|
+| user26|2025-04-20 21:45:03|Breaking news abo...|[analytics, science]|     New York|  155|      24|
+| user11|2025-04-20 21:45:03|Interesting persp...|[trending, ML, pr...|        Miami|  799|     152|
+| user79|2025-04-20 21:45:03|Excited to explor...|[travel, educatio...|       Denver|  892|       2|
+| user90|2025-04-20 21:45:03|Everyone should k...|            [sports]|       Denver|  106|     263|
+|  user8|2025-04-20 21:45:04|Can't believe wha...|[news, bigdata, p...|       Austin|   63|     197|
+| user75|2025-04-20 21:45:04|Learning more abo...|[science, music, ...|  Los Angeles|  225|      78|
+| user24|2025-04-20 21:45:05|Learning more abo...|  [analytics, kafka]|      Seattle|  109|     148|
+| user30|2025-04-20 21:45:05|Interesting persp...|    [health, movies]|        Miami|  958|     183|
+| user71|2025-04-20 21:45:05|Learning more abo...|[food, environmen...|       Boston|  817|     174|
+| user20|2025-04-20 21:45:05|Everyone should k...|           [fashion]|      Seattle|  980|     126|
+| user24|2025-04-20 21:45:06|Interesting persp...|[kafka, fashion, ...|       Boston|  553|     173|
+| user65|2025-04-20 21:45:06|What do you think...|[streaming, progr...|      Chicago|  508|     201|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 19
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user94|2025-04-20 21:46:00|Here's my take on...|[education, datab...|      Seattle|  976|      20|
+| user71|2025-04-20 21:46:00|Excited to explor...|[analytics, envir...|  Los Angeles|  531|     189|
+| user26|2025-04-20 21:46:00|Interesting persp...|[food, kafka, ana...|       Boston|  972|     132|
+| user92|2025-04-20 21:46:00|Here's my take on...|[analytics, fitne...|Washington DC|  674|     134|
+| user67|2025-04-20 21:46:01|Everyone should k...|[environment, mov...|       Boston|  774|      65|
+| user25|2025-04-20 21:46:01|Amazing developme...|[fashion, spark, ...|       Austin|  690|      11|
+| user85|2025-04-20 21:46:01|Interesting persp...|[java, spark, pyt...|      Chicago|  622|     194|
+| user14|2025-04-20 21:46:01|Everyone should k...|[AI, programming,...|       Boston|  953|     151|
+| user81|2025-04-20 21:46:02|Just shared my th...|                [ML]|Washington DC|   72|     191|
+| user16|2025-04-20 21:46:02|Breaking news abo...|[sports, tech, da...|       Austin|  539|     113|
+|  user5|2025-04-20 21:46:02|Can't believe wha...|[programming, foo...|     New York|  514|     276|
+| user57|2025-04-20 21:46:03|Just shared my th...|[ML, cloud, analy...|       Boston|  460|     178|
+| user48|2025-04-20 21:46:03|Breaking news abo...|[tech, movies, pr...|     New York|  102|     218|
+| user98|2025-04-20 21:46:03|Here's my take on...|[datascience, ana...|        Miami|  928|     245|
+| user18|2025-04-20 21:46:04|Amazing developme...|[ML, python, envi...|       Denver|  394|     172|
+| user84|2025-04-20 21:46:04|Learning more abo...|              [tech]|San Francisco|  382|      21|
+| user36|2025-04-20 21:46:04|Just shared my th...|[ML, fitness, pyt...|     New York|  639|     214|
+| user40|2025-04-20 21:46:04|What do you think...|              [tech]|      Seattle|  842|     146|
+| user84|2025-04-20 21:46:05|Here's my take on...|[fitness, analytics]|      Seattle|  942|     220|
+| user90|2025-04-20 21:46:05|What do you think...|[health, movies, ...|      Seattle|  323|      81|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 20
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user97|2025-04-20 21:47:00|Can't believe wha...|             [spark]|     New York|   80|      49|
+| user88|2025-04-20 21:47:00|Amazing developme...|[fitness, databas...|  Los Angeles|  401|      40|
+| user58|2025-04-20 21:47:01|Here's my take on...|[streaming, music...|      Seattle|  122|      31|
+|  user5|2025-04-20 21:47:01|Here's my take on...|[health, ML, musi...|        Miami|  190|     147|
+| user68|2025-04-20 21:47:01|Everyone should k...|[java, fitness, d...|       Boston|  416|     272|
+| user70|2025-04-20 21:47:01|Can't believe wha...|          [AI, tech]|       Austin|  121|     260|
+|  user4|2025-04-20 21:47:02|What do you think...|             [music]|San Francisco|  393|     209|
+| user99|2025-04-20 21:47:02|Learning more abo...|    [python, travel]|      Chicago|   83|     238|
+| user57|2025-04-20 21:47:02|What do you think...|[trending, stream...|      Chicago|  784|     290|
+| user77|2025-04-20 21:47:03|Learning more abo...| [java, datascience]|        Miami|  324|     206|
+|user100|2025-04-20 21:47:03|Just shared my th...|[kafka, music, ed...|     New York|  253|     103|
+| user53|2025-04-20 21:47:03|Here's my take on...|           [fashion]|Washington DC|   98|      50|
+| user81|2025-04-20 21:47:04|Just shared my th...|      [travel, java]|        Miami|  258|      90|
+| user42|2025-04-20 21:47:04|Can't believe wha...|              [java]|      Seattle|  601|     278|
+| user34|2025-04-20 21:47:04|What do you think...|[datascience, mov...|        Miami|  149|     122|
+| user74|2025-04-20 21:47:05|Just shared my th...|[fitness, music, ...|        Miami|  759|     192|
+| user78|2025-04-20 21:47:05|What do you think...|             [kafka]|Washington DC|  707|     192|
+| user54|2025-04-20 21:47:05|Learning more abo...|[food, cloud, dat...|      Chicago|  354|     229|
+| user39|2025-04-20 21:47:06|Interesting persp...|[fashion, streami...|      Seattle|  245|     263|
+| user71|2025-04-20 21:47:06|What do you think...|[analytics, healt...|       Austin|  836|      79|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 21
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user71|2025-04-20 21:48:00|Learning more abo...|[database, news, ...|       Boston|  595|     136|
+| user39|2025-04-20 21:48:00|Just shared my th...|[tech, spark, ML,...|San Francisco|  846|      40|
+| user86|2025-04-20 21:48:01|Everyone should k...|   [python, fitness]|        Miami|  861|     142|
+| user39|2025-04-20 21:48:01|Here's my take on...|              [tech]|Washington DC|  714|      95|
+| user15|2025-04-20 21:48:01|Just shared my th...|[database, news, ...|Washington DC|  391|     300|
+| user22|2025-04-20 21:48:02|Everyone should k...|[bigdata, program...|     New York|  116|     175|
+| user20|2025-04-20 21:48:02|Excited to explor...|[trending, movies...|      Chicago|  698|     102|
+| user63|2025-04-20 21:48:02|Here's my take on...|[datascience, mov...|      Chicago|  320|      62|
+| user30|2025-04-20 21:48:03|Amazing developme...|       [datascience]|     New York|  900|     180|
+| user44|2025-04-20 21:48:03|Interesting persp...|[java, tech, fash...|        Miami|  502|      23|
+| user23|2025-04-20 21:48:03|Learning more abo...|       [datascience]|Washington DC|  894|     139|
+| user48|2025-04-20 21:48:03|Amazing developme...|[bigdata, AI, pyt...|Washington DC|  155|     125|
+| user71|2025-04-20 21:48:04|Everyone should k...|[streaming, analy...|      Chicago|  611|     180|
+| user29|2025-04-20 21:48:04|Just shared my th...|           [bigdata]|     New York|  717|     233|
+| user89|2025-04-20 21:48:04|Breaking news abo...|[tech, AI, progra...|       Austin|  664|     266|
+|  user4|2025-04-20 21:48:04|Here's my take on...|[java, health, ne...|       Boston|  833|      82|
+| user68|2025-04-20 21:48:05|Interesting persp...|             [spark]|        Miami|  905|     243|
+| user24|2025-04-20 21:48:05|Learning more abo...|[education, spark...|     New York|  396|       2|
+|  user2|2025-04-20 21:48:05|Just shared my th...|           [fashion]|  Los Angeles|  108|      68|
+| user25|2025-04-20 21:48:06|Breaking news abo...|           [fashion]|        Miami|  929|     172|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 22
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user25|2025-04-20 21:49:00|Learning more abo...|[music, database,...|        Miami|  610|      49|
+| user98|2025-04-20 21:49:00|What do you think...|          [ML, news]|Washington DC|  682|     265|
+| user72|2025-04-20 21:49:00|Learning more abo...|      [food, sports]|      Seattle|  980|      53|
+| user13|2025-04-20 21:49:00|Just shared my th...|[java, AI, analyt...|      Seattle|  588|     205|
+| user59|2025-04-20 21:49:01|Excited to explor...|   [sports, fitness]|San Francisco|  877|     121|
+| user66|2025-04-20 21:49:01|Here's my take on...|          [trending]|       Denver|  743|     176|
+| user99|2025-04-20 21:49:01|Amazing developme...|[education, datab...|Washington DC|  363|     295|
+| user18|2025-04-20 21:49:01|Interesting persp...|      [sports, java]|       Austin|    3|      70|
+| user19|2025-04-20 21:49:02|Here's my take on...|           [bigdata]|       Denver|   81|      60|
+| user57|2025-04-20 21:49:02|Excited to explor...|         [analytics]|San Francisco|  604|      71|
+| user19|2025-04-20 21:49:02|Everyone should k...|[analytics, datab...|      Chicago|  944|     292|
+| user76|2025-04-20 21:49:03|Interesting persp...|[database, health...|       Boston|  697|     225|
+|  user1|2025-04-20 21:49:03|What do you think...|[tech, kafka, str...|     New York|  539|     293|
+| user75|2025-04-20 21:49:03|Amazing developme...|           [fitness]|      Seattle|  377|     268|
+| user87|2025-04-20 21:49:03|Breaking news abo...|[food, cloud, edu...|     New York|   98|     220|
+| user66|2025-04-20 21:49:04|Can't believe wha...|[tech, music, dat...|San Francisco|  339|     169|
+| user95|2025-04-20 21:49:04|Amazing developme...|[news, analytics,...|       Denver|  828|     222|
+| user74|2025-04-20 21:49:04|Here's my take on...|[programming, sci...|     New York|  709|      87|
+| user16|2025-04-20 21:49:05|Just shared my th...|[programming, tra...|San Francisco|  950|     181|
+| user13|2025-04-20 21:49:05|Learning more abo...|[travel, educatio...|       Denver|  989|     227|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 23
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|  user4|2025-04-20 21:50:00|Everyone should k...|[cloud, fashion, ...|  Los Angeles|  950|     119|
+|  user1|2025-04-20 21:50:00|Learning more abo...|[spark, food, music]|     New York|  805|       6|
+| user68|2025-04-20 21:50:00|Excited to explor...|   [AI, cloud, food]|      Seattle|  303|     273|
+| user72|2025-04-20 21:50:01|Just shared my th...|[programming, tec...|       Austin|  924|     187|
+| user98|2025-04-20 21:50:01|Amazing developme...|[trending, stream...|      Seattle|  597|      38|
+| user41|2025-04-20 21:50:01|Excited to explor...|[science, movies,...|       Austin|  822|      74|
+|  user1|2025-04-20 21:50:02|Can't believe wha...|             [spark]|        Miami|  758|     112|
+| user72|2025-04-20 21:50:02|Here's my take on...|[python, streamin...|San Francisco|  827|      28|
+| user68|2025-04-20 21:50:03|Just shared my th...|      [spark, cloud]|     New York|  294|      27|
+| user26|2025-04-20 21:50:03|Just shared my th...|[tech, bigdata, p...|  Los Angeles|  767|     141|
+| user44|2025-04-20 21:50:03|Breaking news abo...|[health, environm...|       Denver|   63|     135|
+| user18|2025-04-20 21:50:03|Can't believe wha...|      [food, movies]|        Miami| 1000|      85|
+| user32|2025-04-20 21:50:04|Here's my take on...|[science, food, t...|      Seattle|  664|       6|
+| user13|2025-04-20 21:50:04|Here's my take on...|[programming, foo...|      Seattle|  160|     117|
+| user66|2025-04-20 21:50:04|Everyone should k...|          [trending]|  Los Angeles|   21|     194|
+| user21|2025-04-20 21:50:05|Amazing developme...|[fashion, food, A...|     New York|  455|     175|
+| user76|2025-04-20 21:50:05|What do you think...|[programming, foo...|       Boston|  368|     300|
+|  user4|2025-04-20 21:50:05|Learning more abo...|[news, fitness, c...|       Austin|  657|     144|
+| user94|2025-04-20 21:50:05|Just shared my th...|[database, news, ...|       Boston|  616|     167|
+| user10|2025-04-20 21:50:06|Excited to explor...|[streaming, sport...|        Miami|   18|     296|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 24
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user12|2025-04-20 21:51:00|Learning more abo...|[programming, tra...|Washington DC|   31|      75|
+| user56|2025-04-20 21:51:00|Interesting persp...|[java, movies, he...|  Los Angeles|  304|     253|
+| user78|2025-04-20 21:51:00|Here's my take on...|[trending, cloud,...|  Los Angeles|  409|     265|
+| user79|2025-04-20 21:51:01|Here's my take on...|[news, datascienc...|  Los Angeles|   53|      53|
+| user75|2025-04-20 21:51:01|Interesting persp...|[bigdata, ML, ana...|      Chicago|  929|     134|
+| user80|2025-04-20 21:51:02|Here's my take on...|[movies, java, da...|  Los Angeles|  766|     107|
+|  user6|2025-04-20 21:51:02|Breaking news abo...|[fitness, datasci...|      Seattle|   52|     114|
+| user80|2025-04-20 21:51:02|Can't believe wha...|[cloud, analytics...|       Austin|  732|     197|
+| user91|2025-04-20 21:51:03|Everyone should k...|           [fitness]|Washington DC|   60|     230|
+| user77|2025-04-20 21:51:03|Can't believe wha...|[kafka, travel, f...|Washington DC|  368|     221|
+| user88|2025-04-20 21:51:03|Can't believe wha...|            [sports]|       Boston|  460|     236|
+| user31|2025-04-20 21:51:04|Excited to explor...|             [kafka]|      Chicago|   29|     293|
+| user96|2025-04-20 21:51:04|What do you think...|[bigdata, streami...|     New York|  107|      67|
+| user57|2025-04-20 21:51:04|Amazing developme...|[news, spark, str...|       Austin|  675|     287|
+| user87|2025-04-20 21:51:05|Amazing developme...|[datascience, dat...|     New York|  473|      95|
+| user14|2025-04-20 21:51:05|Excited to explor...|[music, spark, tech]|Washington DC|  972|     288|
+|user100|2025-04-20 21:51:05|What do you think...|          [database]|San Francisco|  641|     103|
+|  user1|2025-04-20 21:51:05|Breaking news abo...|[analytics, healt...|Washington DC|  966|     167|
+| user63|2025-04-20 21:51:06|Amazing developme...|          [news, AI]|       Austin|  511|     161|
+| user18|2025-04-20 21:51:06|Just shared my th...|    [travel, sports]|        Miami|  445|     167|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 25
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user41|2025-04-20 21:52:00|Learning more abo...|[streaming, cloud...|  Los Angeles|   31|     156|
+|  user6|2025-04-20 21:52:00|Excited to explor...|[analytics, envir...|       Austin|  176|      75|
+| user53|2025-04-20 21:52:00|What do you think...|[environment, sci...|San Francisco|  840|     110|
+| user90|2025-04-20 21:52:00|Amazing developme...|[streaming, envir...|  Los Angeles|  195|      37|
+| user69|2025-04-20 21:52:01|Excited to explor...|       [kafka, news]|       Denver|  711|      45|
+| user78|2025-04-20 21:52:01|What do you think...|[cloud, music, tr...|      Chicago|  349|     277|
+| user40|2025-04-20 21:52:01|Can't believe wha...|  [database, travel]|        Miami|  935|      26|
+| user84|2025-04-20 21:52:01|Amazing developme...|[ML, fashion, tra...|        Miami|  356|      83|
+| user61|2025-04-20 21:52:02|Can't believe wha...|  [fitness, science]|       Austin|  663|      88|
+| user65|2025-04-20 21:52:02|Breaking news abo...|[fashion, fitness...|       Boston|  998|      16|
+| user78|2025-04-20 21:52:02|Here's my take on...|[bigdata, program...|San Francisco|  694|     198|
+| user83|2025-04-20 21:52:03|Breaking news abo...|    [java, database]|  Los Angeles|  671|     289|
+| user46|2025-04-20 21:52:03|Just shared my th...|[programming, tra...|       Denver|  175|      61|
+| user28|2025-04-20 21:52:03|Breaking news abo...|[sports, educatio...|Washington DC|  825|     151|
+|  user9|2025-04-20 21:52:04|Learning more abo...| [movies, streaming]|Washington DC|  220|     160|
+| user29|2025-04-20 21:52:04|What do you think...|[bigdata, datasci...|      Seattle|    2|      46|
+| user79|2025-04-20 21:52:04|Can't believe wha...|[streaming, educa...|      Seattle|  740|     195|
+| user15|2025-04-20 21:52:05|What do you think...|             [spark]|        Miami|  301|     119|
+| user30|2025-04-20 21:52:05|Learning more abo...|            [travel]|      Seattle|  113|     264|
+| user51|2025-04-20 21:52:05|Here's my take on...|[trending, food, ...|      Chicago|  491|     180|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 26
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user46|2025-04-20 21:53:00|Interesting persp...|          [AI, java]|Washington DC|  944|     199|
+| user19|2025-04-20 21:53:00|Breaking news abo...|[streaming, music...|       Denver|  295|     257|
+| user16|2025-04-20 21:53:00|Can't believe wha...|             [kafka]|      Chicago|  274|      91|
+| user83|2025-04-20 21:53:01|Learning more abo...|[cloud, fashion, ...|       Denver|   58|      51|
+| user69|2025-04-20 21:53:01|What do you think...|[health, science,...|San Francisco|  199|     211|
+| user98|2025-04-20 21:53:01|Excited to explor...|          [database]|  Los Angeles|  267|      53|
+| user50|2025-04-20 21:53:02|Here's my take on...|[trending, cloud,...|      Seattle|  131|      26|
+| user77|2025-04-20 21:53:02|Interesting persp...|[science, fashion...|San Francisco|  782|      77|
+|  user2|2025-04-20 21:53:02|Learning more abo...|[java, streaming,...|     New York|  245|     132|
+| user61|2025-04-20 21:53:03|Interesting persp...|[food, trending, ...|      Chicago|  174|     288|
+| user40|2025-04-20 21:53:03|Everyone should k...|[education, music...|       Boston|  739|     115|
+|  user7|2025-04-20 21:53:03|Interesting persp...| [music, travel, AI]|San Francisco|  971|     209|
+| user72|2025-04-20 21:53:03|Excited to explor...|[bigdata, food, e...|       Austin|  127|     174|
+| user16|2025-04-20 21:53:03|Amazing developme...|[programming, new...|  Los Angeles|  732|     146|
+| user43|2025-04-20 21:53:04|Learning more abo...|[trending, educat...|     New York|  448|      39|
+| user13|2025-04-20 21:53:04|Can't believe wha...|[datascience, mus...|       Boston|  260|      17|
+| user38|2025-04-20 21:53:04|Amazing developme...|[travel, health, ...|        Miami|  196|     256|
+| user73|2025-04-20 21:53:05|What do you think...|[movies, food, he...|Washington DC|  226|     109|
+| user54|2025-04-20 21:53:05|Excited to explor...|[database, food, ...|San Francisco|  215|      38|
+| user87|2025-04-20 21:53:05|Here's my take on...|[python, health, ...|     New York|  643|     105|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 27
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user18|2025-04-20 21:54:00|Everyone should k...|             [cloud]|       Austin|  734|      86|
+|  user2|2025-04-20 21:54:00|Amazing developme...|   [fitness, movies]|      Chicago|  178|     141|
+| user42|2025-04-20 21:54:00|Excited to explor...|   [bigdata, health]|        Miami|  251|     166|
+| user32|2025-04-20 21:54:01|Here's my take on...|[sports, spark, M...|      Seattle|  388|     207|
+| user23|2025-04-20 21:54:01|Excited to explor...|[datascience, str...|       Denver|  126|     198|
+|  user9|2025-04-20 21:54:01|Just shared my th...|[movies, news, mu...|San Francisco|  187|      47|
+| user19|2025-04-20 21:54:01|Can't believe wha...|[kafka, bigdata, AI]|       Austin|  731|     181|
+| user97|2025-04-20 21:54:01|Amazing developme...|[database, health...|        Miami|  778|     235|
+| user68|2025-04-20 21:54:02|Interesting persp...|[trending, music,...|      Seattle|   23|      57|
+| user63|2025-04-20 21:54:02|Interesting persp...|[education, AI, s...|San Francisco|  519|     112|
+| user82|2025-04-20 21:54:02|Just shared my th...|[fitness, cloud, ...|      Chicago|  559|     300|
+| user72|2025-04-20 21:54:02|Excited to explor...|            [movies]|        Miami|  318|     275|
+|  user3|2025-04-20 21:54:03|Here's my take on...|[java, kafka, tra...|       Austin|  658|      84|
+| user78|2025-04-20 21:54:03|What do you think...|            [sports]|     New York|  640|     164|
+| user72|2025-04-20 21:54:04|Interesting persp...|[spark, python, d...|      Seattle|   23|     241|
+| user90|2025-04-20 21:54:04|Everyone should k...|[movies, sports, ...|  Los Angeles|  540|     193|
+| user37|2025-04-20 21:54:04|Excited to explor...|[environment, edu...|       Austin|  441|     132|
+| user88|2025-04-20 21:54:04|Can't believe wha...|             [spark]|       Austin|  185|     193|
+| user41|2025-04-20 21:54:05|Learning more abo...|[programming, kafka]|       Austin|  379|     194|
+| user54|2025-04-20 21:54:05|Just shared my th...|     [music, sports]|        Miami|  317|     152|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 28
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|  user8|2025-04-20 21:55:00|Everyone should k...|[sports, news, tr...|       Boston|  370|     210|
+| user64|2025-04-20 21:55:00|What do you think...|   [database, kafka]|      Seattle|  699|     218|
+| user36|2025-04-20 21:55:00|Breaking news abo...|              [news]|Washington DC|  750|      69|
+| user23|2025-04-20 21:55:01|Can't believe wha...|[kafka, streaming...|San Francisco|  452|      60|
+| user30|2025-04-20 21:55:01|Here's my take on...|[kafka, music, st...|       Austin|  416|     231|
+| user14|2025-04-20 21:55:01|Here's my take on...|[fitness, educati...|  Los Angeles|  737|      12|
+| user73|2025-04-20 21:55:01|What do you think...|[travel, educatio...|       Boston|  173|     113|
+| user13|2025-04-20 21:55:02|Everyone should k...|[health, streamin...|  Los Angeles|  620|      61|
+| user89|2025-04-20 21:55:02|Can't believe wha...|     [cloud, movies]|  Los Angeles|  382|     116|
+| user77|2025-04-20 21:55:02|Interesting persp...|[food, analytics,...|       Boston|  296|     280|
+| user32|2025-04-20 21:55:03|Just shared my th...|[kafka, movies, s...|Washington DC|  405|     227|
+|  user6|2025-04-20 21:55:03|Here's my take on...|[programming, music]|     New York|  639|     193|
+| user42|2025-04-20 21:55:03|Interesting persp...|             [cloud]|      Chicago|  215|     156|
+| user24|2025-04-20 21:55:04|Breaking news abo...| [news, environment]|       Austin|  135|      69|
+| user26|2025-04-20 21:55:04|Excited to explor...|[movies, trending...|     New York|   88|      94|
+| user87|2025-04-20 21:55:04|What do you think...|[cloud, spark, tech]|San Francisco|  374|     144|
+|  user7|2025-04-20 21:55:05|Excited to explor...|[analytics, movie...|       Denver|  653|      84|
+| user88|2025-04-20 21:55:05|Just shared my th...|[kafka, fashion, ...|      Chicago|  292|      27|
+| user86|2025-04-20 21:55:05|Just shared my th...|            [sports]|      Seattle|  717|     163|
+| user66|2025-04-20 21:55:06|Interesting persp...|          [trending]|  Los Angeles|  739|      49|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 29
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user19|2025-04-20 21:56:00|Just shared my th...|[spark, datascien...|       Austin|  750|     127|
+| user66|2025-04-20 21:56:00|Amazing developme...|[tech, cloud, spo...|San Francisco|   19|     159|
+| user28|2025-04-20 21:56:00|Can't believe wha...|[tech, sports, ja...|       Denver|  601|     295|
+| user80|2025-04-20 21:56:00|Just shared my th...|            [sports]|       Austin|  333|       3|
+| user32|2025-04-20 21:56:01|Learning more abo...|             [cloud]|       Denver|  186|      77|
+| user48|2025-04-20 21:56:01|Here's my take on...|[sports, bigdata,...|      Seattle|  999|     239|
+| user39|2025-04-20 21:56:01|Breaking news abo...|[trending, music,...|       Denver|  485|     228|
+| user10|2025-04-20 21:56:01|Here's my take on...|   [education, news]|     New York|  497|     250|
+| user54|2025-04-20 21:56:02|Breaking news abo...|[science, program...|      Chicago|  587|       4|
+| user30|2025-04-20 21:56:02|What do you think...|     [music, travel]|  Los Angeles|  976|      76|
+| user46|2025-04-20 21:56:02|Here's my take on...| [travel, cloud, ML]|       Boston|  386|     153|
+| user14|2025-04-20 21:56:02|What do you think...|[ML, streaming, f...|      Chicago|  224|     116|
+| user68|2025-04-20 21:56:03|Learning more abo...|[python, programm...|     New York|  297|      65|
+| user31|2025-04-20 21:56:03|Here's my take on...|          [database]|       Austin|  823|     172|
+| user80|2025-04-20 21:56:03|Can't believe wha...|[sports, environm...|        Miami|  602|     118|
+| user48|2025-04-20 21:56:04|Learning more abo...|[health, food, tr...|       Boston|  563|      30|
+| user40|2025-04-20 21:56:04|Excited to explor...|[ML, food, bigdat...|      Chicago|  637|     178|
+| user34|2025-04-20 21:56:04|Breaking news abo...|         [education]|       Boston|  181|     299|
+| user41|2025-04-20 21:56:04|What do you think...|[music, education...|       Denver|  337|     287|
+| user67|2025-04-20 21:56:04|Just shared my th...| [database, fashion]|      Seattle|  262|      40|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 30
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user87|2025-04-20 21:57:00|Everyone should k...|[sports, food, st...|      Chicago|  252|       2|
+| user21|2025-04-20 21:57:00|Interesting persp...|[java, education,...|       Boston|  754|     194|
+| user18|2025-04-20 21:57:01|Learning more abo...|[environment, mus...|     New York|  294|      46|
+| user51|2025-04-20 21:57:01|Here's my take on...|           [bigdata]|      Chicago|  938|     161|
+| user15|2025-04-20 21:57:01|Amazing developme...|[news, AI, java, ...|San Francisco|  697|      53|
+| user51|2025-04-20 21:57:01|What do you think...|[fashion, spark, ...|       Boston|  754|     113|
+| user12|2025-04-20 21:57:02|Breaking news abo...|                [AI]|        Miami|  765|     257|
+| user90|2025-04-20 21:57:02|Breaking news abo...|[health, tech, cl...|      Seattle|  816|     288|
+| user80|2025-04-20 21:57:02|Here's my take on...| [education, python]|  Los Angeles|  925|      43|
+| user78|2025-04-20 21:57:02|Can't believe wha...|[spark, health, a...|       Austin|  784|     174|
+| user83|2025-04-20 21:57:02|Excited to explor...|[fitness, science...|      Chicago|  882|     296|
+| user42|2025-04-20 21:57:03|Interesting persp...|   [news, kafka, AI]|       Austin|  865|      51|
+| user15|2025-04-20 21:57:03|Breaking news abo...|     [food, fitness]|  Los Angeles|  991|     265|
+| user34|2025-04-20 21:57:03|Everyone should k...|[environment, str...|      Chicago|  416|     106|
+| user42|2025-04-20 21:57:04|What do you think...|[datascience, AI,...|  Los Angeles|  312|      56|
+| user91|2025-04-20 21:57:04|Learning more abo...|[science, kafka, ...|Washington DC|  514|     246|
+| user73|2025-04-20 21:57:04|Interesting persp...|    [music, bigdata]|San Francisco|  812|      21|
+| user91|2025-04-20 21:57:04|Can't believe wha...|[travel, datascie...|       Denver|  472|      12|
+| user87|2025-04-20 21:57:05|Can't believe wha...|[analytics, envir...|San Francisco|  884|      53|
+| user16|2025-04-20 21:57:05|Here's my take on...|[database, progra...|     New York|  623|     125|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 31
+-------------------------------------------
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+|user_id|          timestamp|             content|            hashtags|     location|likes|retweets|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+| user70|2025-04-20 21:58:00|Learning more abo...|[python, educatio...|Washington DC|  902|     226|
+| user62|2025-04-20 21:58:00|Learning more abo...|[python, database...|Washington DC|  589|     294|
+| user70|2025-04-20 21:58:00|Breaking news abo...|             [spark]|  Los Angeles|  262|      78|
+| user36|2025-04-20 21:58:00|Excited to explor...|             [spark]|     New York|    1|     159|
+| user10|2025-04-20 21:58:01|Interesting persp...|[food, bigdata, n...|      Chicago|  536|      75|
+|  user8|2025-04-20 21:58:01|Breaking news abo...|[movies, database...|Washington DC|   38|     281|
+| user63|2025-04-20 21:58:01|Breaking news abo...|[music, cloud, mo...|  Los Angeles|   11|      91|
+| user16|2025-04-20 21:58:01|Interesting persp...|[travel, ML, AI, ...|Washington DC|  229|     202|
+|  user3|2025-04-20 21:58:02|Amazing developme...|[sports, cloud, p...|  Los Angeles|  117|     174|
+| user85|2025-04-20 21:58:02|Interesting persp...|[education, envir...|        Miami|  846|      24|
+| user23|2025-04-20 21:58:02|Excited to explor...|[environment, mus...|San Francisco|  238|      76|
+| user91|2025-04-20 21:58:02|Breaking news abo...|[bigdata, sports,...|       Austin|  220|     295|
+| user91|2025-04-20 21:58:03|Breaking news abo...|[java, environmen...|  Los Angeles|  493|       8|
+| user39|2025-04-20 21:58:03|Learning more abo...|[java, music, new...|Washington DC|  648|     278|
+| user72|2025-04-20 21:58:03|Amazing developme...|[news, sports, tr...|        Miami|   45|     107|
+| user52|2025-04-20 21:58:03|Here's my take on...|[fitness, bigdata...|  Los Angeles|  152|      75|
+| user80|2025-04-20 21:58:03|Here's my take on...|[sports, tech, bi...|Washington DC|   80|      48|
+| user64|2025-04-20 21:58:04|Learning more abo...|[travel, bigdata,...|       Boston|  287|     202|
+| user50|2025-04-20 21:58:04|Interesting persp...|[movies, tech, sp...|  Los Angeles|  653|     123|
+| user75|2025-04-20 21:58:04|Amazing developme...|[AI, python, fitn...|      Chicago|  833|     127|
++-------+-------------------+--------------------+--------------------+-------------+-----+--------+
+only showing top 20 rows
+

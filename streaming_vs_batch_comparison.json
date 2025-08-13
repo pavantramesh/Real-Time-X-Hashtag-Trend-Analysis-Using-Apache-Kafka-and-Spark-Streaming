@@ -1,0 +1,17 @@
+{
+    "timestamp": "2025-04-20 22:09:40",
+    "streaming": {
+        "total_records": 837,
+        "top_hashtag": "fashion",
+        "window_count": 3
+    },
+    "batch": {
+        "total_records": 837,
+        "top_hashtag": "kafka",
+        "execution_time": 3.4504308700561523
+    },
+    "comparison": {
+        "same_record_count": true,
+        "same_top_hashtag": false
+    }
+}
