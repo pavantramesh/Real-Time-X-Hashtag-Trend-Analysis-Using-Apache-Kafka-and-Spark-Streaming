@@ -141,12 +141,7 @@ The project generates several outputs:
   kafka_2.13-3.4.0/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic raw-tweets --from-beginning
   ```
 
-## Authors
 
-- [Your Name]
-- [Team Member 2]
-- [Team Member 3]
-- [Team Member 4]
 
 ## License
 
